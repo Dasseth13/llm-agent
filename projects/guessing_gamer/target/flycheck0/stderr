@@ -1,0 +1,14 @@
+    Checking libc v0.2.191
+    Checking getrandom v0.4.3
+    Checking rand v0.10.4
+    Checking guessing_gamer v0.1.0 (/Users/sethaaronson/projects/guessing_gamer)
+warning: unused dependency `rand`
+ --> Cargo.toml:7:1
+  |
+7 | rand = "0.10.1"
+  | ^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `rand`
+warning: `guessing_gamer` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.63s
